@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js color_bw">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Idol 2 - Zong</title>
+    <link
+      rel="stylesheet"
+      href="https://www.zong.com.pk/assets/css/googlesearch.css"
+    />
+
+    <link rel="stylesheet" href="css/chosen.min.css" />
+    <link rel="stylesheet" href="css/googlesearch.css" />
+    <link rel="stylesheet" href="css/slider.css" />
+    <link rel="stylesheet" href="css/main_bundle.css" />
+    <!-- <link rel="stylesheet" href="css/main_bundle.min.css" /> -->
+    <link rel="stylesheet" href="css/custom.min.css" />
+    <link rel="stylesheet" href="css/black-white.css" />
+
+    <style>
+      .footer_idol img {
+        width: 230px;
+      }
+
+      .idol_heading {
+        background-color: rgb(255, 255, 255, 80%);
+        border: 1px solid #fff;
+        border-radius: 0 8px 8px 0;
+        box-shadow: -1px 1px 0 0 #000;
+        color: var(--primary_color) !important;
+        padding: 2% 0;
+      }
+
+      .text_shadow {
+        text-shadow: 0 1px #000;
+      }
+
+      .idol_row {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 24px;
+      }
+
+      .idol_row_wrapper {
+        align-items: center;
+        background-color: #1c3166;
+        /* background-color: rgb(255, 255, 255, 30%); */
+        border: 1px solid #fff;
+        border-radius: 0 8px 8px 0;
+        box-shadow: -1px 1px 0 0 #000;
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+        width: 100%;
+      }
+
+      .idol_row.wild_card .idol_row_wrapper {
+        background-color: var(--primary_color);
+      }
+
+      .idol_info h2 {
+        flex: 1;
+        line-height: 1.2;
+        margin-bottom: 0;
+        text-align: center;
+      }
+
+      .idol_name,
+      .idol_code {
+        border-right: 1px solid #000;
+        padding: 0 12px;
+      }
+
+      .idol_code {
+        border-left: 1px solid #fff;
+        border-right-color: transparent;
+        position: relative;
+      }
+
+      /* 
+      .idol_code::after {
+        content: "";
+        background-color: #fff;
+        height: 100%;
+        width: 1px;
+        position: absolute;
+        right: -2px;
+        top: 0;
+      }
+         */
+
+      .idol_info,
+      .idol_form {
+        grid-column: span 5;
+      }
+
+      .idol_form {
+        gap: 12px;
+      }
+
+      .idol_form_wrapper {
+        background-color: #fff;
+        /* background-color: rgb(255, 255, 255, 0.7); */
+        padding: 5px;
+        border-radius: 8px;
+        width: 50%;
+      }
+
+      .idol_form label {
+        color: #000;
+        font-family: var(--geo_md);
+        font-size: 14px;
+        margin-bottom: 0;
+      }
+
+      .idol_form .form-control {
+        background-color: transparent;
+        border: 0 none;
+        font-size: 14px;
+        padding: 0;
+      }
+
+      .idol_form .form-control:focus {
+        box-shadow: none;
+        outline: none;
+      }
+
+      .idol_vote {
+        grid-column: span 2;
+      }
+
+      .idol_media {
+        position: relative;
+        height: 150px;
+        width: 150px;
+        text-align: center;
+      }
+
+      .idol_media img {
+        display: inline-block;
+      }
+
+      .idol_media > img {
+        height: 97%;
+        width: 94%;
+        display: inline-block;
+        margin-top: 2px;
+      }
+
+      .idol_media_frame {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .idol_media_frame img {
+        width: 100%;
+        height: 100%;
+      }
+      .idol_vote {
+        text-align: center;
+      }
+
+      .idol_vote img {
+        display: inline-block;
+        width: 100%;
+      }
+
+      .idol_card {
+        backdrop-filter: blur(10px);
+        border-color: rgb(255, 255, 255, 0.3);
+        justify-content: center;
+        align-items: center;
+        padding-top: 12px;
+      }
+
+      .idol_card.normal_bg {
+        background-color: rgb(255, 255, 255, 0.2);
+      }
+
+      .idol_card .idol_vote img {
+        width: 70%;
+      }
+
+      #idol_popup .idol_form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px;
+      }
+
+      #idol_popup .idol_form h2 {
+        text-align: center;
+      }
+
+      #idol_popup .idol_form .idol_form_wrapper {
+        border: 1px solid #eee;
+        width: 100%;
+      }
+
+      .border_primary {
+        border-color: var(--primary_color);
+      }
+
+      @media (max-width: 767.98px) {
+        .idol_row {
+          align-items: center;
+          flex-direction: column;
+        }
+
+        .idol_name,
+        .idol_code {
+          border: 0 none;
+        }
+
+        .idol_code::after {
+          display: none;
+        }
+
+        .idol_form,
+        .idol_info {
+          flex-direction: column;
+        }
+
+        .idol_form_wrapper {
+          width: 100%;
+        }
+
+        .idol_info,
+        .idol_form,
+        .idol_vote {
+          grid-column: span 12;
+        }
+
+        .idol_vote img {
+          display: inline-block;
+          width: 60%;
+        }
+
+        .idol_card {
+          margin-bottom: 20px;
+        }
+
+        .inner_content h1.idol_page_title {
+          font-size: 22px;
+          line-height: 1.2;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="main_holder">
+      <section class="hero_holder bg_primary">
+        <div id="main_hero" class="inner_hero">
+          <picture>
+            <source media="(min-width: 575px)" srcset="images/idol_hero.jpg" />
+            <img
+              src="https://www.zong.com.pk/assets/images/prepaid_hero_sm.jpg"
+              alt=""
+            />
+          </picture>
+        </div>
+      </section>
+
+      <main role="main" class="home_content clearfix">
+        <section
+          class="inner_new_single pt-2 inner_content bg_secondary clearfix bg_f position-relative"
+          style="
+            background-image: url(images/idol_bg.png);
+            background-attachment: scroll;
+          "
+        >
+          <div class="container">
+            <div class="row">
+              <div class="col-12 pt-5 pb-5">
+                <article class="pb-5 mb-5">
+                  <h1 class="page_heading text-center idol_page_title">
+                    Every Click Counts!<br />
+                    Lets Get Voting, Lets Get Digital
+                  </h1>
+
+                  <h2 class="text-center mt-5">WILD CARD CONTESTANTS</h2>
+
+                  <div class="idol_row wild_card clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/01-ahmad-hassan.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">ahmad hassan</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol01
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-5 pt-5">
+                    <hr class="opacity-100 bg_primary" />
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/mehtab-ali.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">mehtab ali</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol01
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/muhammad-nabeel.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">muhammad nabeel</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol02
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/romaisa-tariq.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">romaisa tariq</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol03
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/faryal-amber.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">faryal amber</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol04
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/rohail-asghar.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">rohail asghar</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol05
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/hira-qaiser.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">hira qaiser</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol06
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/zain-baloch.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">zain baloch</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol07
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/waqar-hussain.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">waqar hussain</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol08
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/aryaan-naveed.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">aryaan naveed</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol09
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/muhammad-ibrar.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">muhammad ibrar</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol10
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/rouhan-abbas.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">rouhan abbas</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol11
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/merub-javilin.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">merub javilin</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol12
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/samiya-gohar.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">samiya gohar</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol13
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/maham-tahir.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">maham tahir</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol14
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/tarab-nafees.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">tarab nafees</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol15
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="idol_row clearfix">
+                    <div class="idol_media">
+                      <img src="images/idol/rawish-rubab.jpg" alt="idol" />
+                      <div class="idol_media_frame">
+                        <img src="images/idol_frame.png" alt="frame" />
+                      </div>
+                    </div>
+
+                    <div class="idol_row_wrapper">
+                      <div class="idol_info d-flex">
+                        <h2 class="idol_name text_shadow">rawish rubab</h2>
+                        <h2 class="idol_code text_shadow">
+                          <span>Code:</span>
+                          Idol16
+                        </h2>
+                      </div>
+                      <div class="idol_form d-flex">
+                        <div class="idol_form_wrapper">
+                          <label for="name" class="form-label">Name</label>
+                          <input
+                            class="form-control"
+                            id="name"
+                            placeholder="Your Name"
+                          />
+                        </div>
+                        <div class="idol_form_wrapper">
+                          <label for="tel" class="form-label">Number</label>
+                          <input
+                            type="tel"
+                            class="form-control"
+                            id="tel"
+                            placeholder="Your Number"
+                          />
+                        </div>
+                      </div>
+                      <div class="idol_vote">
+                        <a
+                          href="javascript:void(0);"
+                          data-bs-toggle="modal"
+                          data-bs-target="#idol_popup"
+                        >
+                          <img src="images/idol_btn.png" alt="vote now" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <h4 class="text-center mt-5">Terms & Conditions</h4>
+                  <ol class="text-white col-lg-7 mx-auto">
+                    <li>
+                      Each user can cast only one vote per contestant using
+                      their valid number.
+                    </li>
+                    <li>
+                      To vote. please enter your name and mobile number
+                      accurately in the required fields.
+                    </li>
+                    <li>
+                      Multiple or duplicate entries from the same number will
+                      not be
+                    </li>
+                    <li>
+                      Votes submitted after the official voting period will not
+                      be acæpted.
+                    </li>
+                    <li>
+                      Zong ZIG reserves the right to verify entries and
+                      disqualify any fraudulent or suspicious votes.
+                    </li>
+                    <li>
+                      The decisions of the Organizer in all matters relating to
+                      the program, competition, or activity shall be final,
+                      conclusive. and binding on all participants. No appeal.
+                      challenge, or correspondence in this regard shall be
+                      entertained
+                    </li>
+                  </ol>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="footer_idol bg-light text-center w-100 p-5 position-absolute bottom-0 left-0"
+          >
+            <img src="images/idol_footer.png" alt="logo" />
+          </div>
+        </section>
+      </main>
+
+      <div
+        class="loader_wrapper w-100 h-100 position-fixed top-0 left-0 bg-light z-3 d-none"
+        style="--bs-bg-opacity: 0.9"
+      >
+        <div class="position-absolute top-50 start-50 translate-middle">
+          <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade popup_msg"
+      id="idol_popup"
+      tabindex="-1"
+      aria-labelledby="idol_popup"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-md modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button
+              type="button"
+              class="close close_pop"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">
+                <i class="fas fa-times"></i>
+              </span>
+            </button>
+
+            <div class="message p-5 text-center">
+              <h2>Your vote has been successfully submitted!</h2>
+              <p>
+                Thank you for casting your vote! Your voice matters, and we
+                appreciate your participation.
+              </p>
+            </div>
+
+            <div class="idol_form d-none">
+              <h2>Arij Rehman</h2>
+              <div class="idol_form_wrapper">
+                <label for="name" class="form-label">Name</label>
+                <input class="form-control" id="name" placeholder="Your Name" />
+              </div>
+              <div class="idol_form_wrapper">
+                <label for="tel" class="form-label">Number</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="tel"
+                  placeholder="Your Number"
+                />
+              </div>
+
+              <p class="mb-0 text-end">
+                <button type="submit" class="btn btn_fill">Send</button>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/modernizr-custom.js"></script>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+
+    <script src="js/jquery.validate.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap-slider_new.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+
+    <script src="js/jquery.marquee.min.js"></script>
+    <script src="js/jquery.mask.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/yall.min.js"></script>
+    <script src="js/choices.min.js"></script>
+    <!-- <script src="js/custom-footer.js" defer="defer"></script> -->
+    <script src="js/main.js"></script>
+    <script>
+      jQuery(document).ready(function ($) {
+        bundle_accordion();
+        $(".more_flt_btn").click(function () {
+          $(this).toggleClass("active");
+          $(this).next().slideToggle();
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Any Element Zoom & Pan Plugin Example</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/jquery.zoom.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .toggle-zoom {
+      position: fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.8);
+      padding: 10px;
+      border-radius: 50%;
+      color: #000;
+      cursor: pointer;
+    }
+
+    .toggle-zoom svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .toggle-zoom.active {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .zoom-container {
+      position: relative;
+    }
+
+    .zoom-container.zoom-active {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .zoom-container.zoom-active .zoom-content {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      z-index: 32;
+    }
+
+    /* Zoom controls */
+    .zoom-container .zoom_controls {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+      padding: 10px;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      width: 120px;
+      height: 50px;
+    }
+
+    .zoom-container.zoom-active .zoom_controls {
+      display: flex;
+    }
+
+
+    .img-holder {
+      position: relative;
+      width: 100%;
+    }
+
+    .img-holder img {
+      display: block;
+      width: 100%;
+    }
+
+
+    .zoom_controls button {
+      width: 32px;
+      height: 32px;
+      font-size: 24px;
+      color: #fff;
+      background-color: rgba(74, 74, 74, 0.9);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="zoom-container">
+
+    <div class="toggle-zoom">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+        <path
+          d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+      </svg>
+    </div>
+
+    <div class="zoom_controls">
+      <button class="imgZoomIn">+</button>
+      <button class="imgZoomOut">-</button>
+    </div>
+
+    <div class="zoom-content">
+
+      <h1>Any Element Zoom & Pan </h1>
+
+      <div class="img-holder">
+        <img src="images/img.jpg" alt="img">
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+  <script src="js/zoom.jquery.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+
+  <script>
+    let zoomPage;
+    let isZoomActive = false;
+
+    function activatePageZoom() {
+      zoomPage = $(".zoom-content").ZoomArea({
+        zoomLevel: 1,
+        minZoomLevel: 1,
+        maxZoomLevel: 3,
+        parentOverflow: "hidden",
+        externalIncrease: ".imgZoomIn",
+        externalDecrease: ".imgZoomOut",
+        virtualScrollbars: true,
+        usedAnimateMethod: "jquery",
+        mouseWheel: true,
+        mouseWheelSpeed: 1
+      });
+    }
+
+    function deactivatePageZoom() {
+      if (zoomPage) {
+        zoomPage.destroy();
+        zoomPage = null;
+      }
+    }
+
+    $(document).ready(function () {
+      $('.toggle-zoom').click(function () {
+        isZoomActive = !isZoomActive;
+        const $container = $('.zoom-container');
+
+        if (isZoomActive) {
+          $container.addClass('zoom-active');
+          activatePageZoom();
+          $(this).addClass('active');
+        } else {
+          $container.removeClass('zoom-active');
+          deactivatePageZoom();
+          $(this).removeClass('active');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

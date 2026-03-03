@@ -1,0 +1,283 @@
+body {
+  background-color: blue;
+  color: #fff;
+}
+
+header .nav_holder,
+header .lg_menu nav>ul>li ul.sec,
+.bg_secondary,
+.owl-theme .owl-dots .owl-dot.active span,
+.single_bundle .single_bundle_wrapper .bundle_front,
+.single_bundle .single_bundle_wrapper .bundle_back,
+section.bg_g.clearfix,
+.volte_device_single,
+.home_hot_bundles,
+.blog_section .blog_single>a,
+.inner_content .table_data,
+.inner_content .form_holder,
+.inner_new_single .table_data td,
+.inner_new_single .table_data thead th,
+.services_sec,
+.video_carousel_holder,
+.blog_section .cate_pill,
+.corner_fill::after,
+.corner_secondary_fill::after,
+.corner_primary_fill::after,
+.ticker_corner_fill::after,
+.inner_corner_fill::after,
+.corner_fill::before,
+.corner_secondary_fill::before,
+.corner_primary_fill::before,
+.ticker_corner_fill::before,
+.inner_corner_fill::before {
+  background-color: blue;
+}
+
+.video_carousel_wrapper.owl-theme .owl-dots .owl-dot span {
+  background-color: #fff;
+}
+
+.video_carousel_wrapper.owl-theme .owl-dots .owl-dot.active span {
+  background-color: var(--primary-color);
+}
+
+.video_carousel_holder,
+.inner_content.bg_secondary .table_data td,
+.inner_content .form_holder,
+.single_bundle {
+  border: 1px solid #fff;
+}
+
+.single_bundle .single_bundle_wrapper .card-footer a,
+.single_bundle .single_bundle_wrapper .card-footer button,
+a.btn.bmz.primary,
+.inner_content.bg_white .table_data,
+.services_sec ul li a img {
+  background-color: blue;
+  border-color: #fff;
+}
+
+article.bmz_text.clearfix h2,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.blog_section h1,
+.blog_section h2,
+.blog_section h3,
+.blog_section h4,
+.blog_section h5,
+.blog_section h6,
+header .lg_menu nav>ul>li>a,
+a,
+.bmz_text p,
+.services_sec ul li a span,
+.single_bundle .single_bundle_wrapper .card-header h2,
+.single_bundle .single_bundle_wrapper .card-header h2 a,
+.single_bundle .single_bundle_wrapper .card-header h2 small,
+.single_bundle .single_bundle_wrapper .card-header h2 small a,
+.bundle_specs_test .specs_col,
+.bundle_specs_test .specs_col span,
+.single_bundle .bundle_back .back_content h2,
+.single_bundle .single_bundle_wrapper .card-footer h6,
+.single_bundle .single_bundle_wrapper .card-footer h6 a,
+.single_bundle .single_bundle_wrapper .card-footer h6 span,
+.single_bundle .bundle_back .back_btn,
+.single_bundle .bundle_back .back_content,
+.single_bundle .bundle_back .back_content h2 small,
+.inner_content a,
+.inner_content.bg_white a,
+.inner_content.bg_white h1,
+.inner_content.bg_white h2,
+.inner_content.bg_white h3,
+.inner_content.bg_white h4,
+.inner_content.bg_white h5,
+.inner_content.bg_white h6,
+.plan_detail_header_single,
+.blog_section .blog_single_content_footer>span,
+.inner_content.bg_white .table_data th,
+.inner_content.bg_white .table_data td,
+.inner_content .table_data td,
+.inner_content .form_holder label,
+.inner_content .form_holder button,
+.inner_new_single,
+.inner_new_single h1,
+.inner_new_single h2,
+.inner_new_single h3,
+.inner_new_single h4,
+.inner_new_single h5,
+.inner_new_single h6,
+.inner_new_single .bundle_highlight_holder ul li .bundle_highlight,
+.inner_new_single .bundle_highlight_holder ul li .bundle_highlight small,
+.inner_new_single .table_data td,
+.inner_new_single .table_data thead th,
+.accord_header,
+.more_filter_btn,
+.inner_content .pagination_holder ul li a,
+time,
+.inner_content.press .press_single .press_content h2 a,
+.inner_content.press .press_single .press_content h2 a:hover,
+.inner_content.press .press_single .press_content h2 a,
+.inner_content.press .press_single .press_content h2 a:hover,
+.pr_videos_main_news .news_title h2,
+.pr_main_news_title h2 a,
+.news_title p a,
+.plan_detail_row_single,
+.sec_title,
+.inner_content p a,
+.inner_hot ul li a,
+.hot_bundles_holder_title,
+footer a,
+footer .footer_single ul li a,
+footer .ext_footer {
+  color: #fff;
+}
+
+.inner_content .pagination_holder ul li.active>a,
+.inner_content .pagination_holder ul li a:hover {
+  background-color: #fff !important;
+  border-color: #fff !important;
+  color: blue;
+}
+
+.form-text.text-muted {
+  color: #fff !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+.inner_new_single .table_data td p {
+  margin-bottom: 0;
+}
+
+header .nav_holder {
+  border-bottom: 1px solid #fff;
+}
+
+section.bg_g.clearfix {
+  border-bottom: 1px solid #fff;
+  border-top: 1px solid #fff;
+}
+
+.marquee_holder {
+  background-color: blue;
+  border-bottom: 1px solid #fff;
+  border-top: 1px solid #fff;
+}
+
+.plan_detail_row_single input[type="submit"],
+.plan_detail_row_single button,
+.plan_detail_row_single button[type="submit"],
+.inner_new_single .bundle_highlight_holder ul li,
+.subscriber_holder button,
+.inner_content.bg_white {
+  background-color: blue;
+  color: #fff;
+}
+
+.blog_section .blog_single>a,
+.plan_detail_row div[class*="col"]:not(:last-child),
+.plan_detail_header div[class*="col"]:not(:last-child),
+.inner_content.bg_white {
+  border-color: white;
+}
+
+.plan_detail_row_single input[type="submit"],
+.plan_detail_row_single button,
+.plan_detail_row_single button[type="submit"],
+.plan_detail,
+.inner_new_single .bundle_highlight_holder ul li {
+  border: 1px solid #fff;
+}
+
+.blog_section hr,
+.subscriber_holder button {
+  border-color: #fff;
+}
+
+.plan_detail_header,
+.plan_detail_row {
+  background-color: blue;
+  border-color: #fff;
+}
+
+
+
+.select_single_cross {
+  background-color: transparent;
+}
+
+.inner_new_single .bundle_highlight_holder ul li .bundle_highlight img,
+.inner_new_single .bundle_highlight_holder ul li .bundle_highlight svg {
+  height: 42px;
+  width: 42px;
+}
+
+.blog_recom_item h6,
+.blog_section .blog_cate_holder ul li a {
+  color: blue;
+}
+
+
+.related_single .card-text,
+.related_single .card-link,
+.choices {
+  color: #000;
+}
+
+.bundle_specs_test .icon_holder svg {
+  width: 50%;
+}
+
+.inner_hot ul li a .flip_front svg,
+.inner_hot ul li a .flip_back svg,
+.bundle_specs_test .icon_holder svg,
+.inner_new_single .bundle_highlight_holder ul li .bundle_highlight svg {
+  fill: #fff;
+}
+
+.inner_hot ul li a .flip_front,
+.inner_hot ul li a .flip_back {
+  background-color: transparent;
+}
+
+.product_title img {
+  filter: invert(1)
+}
+
+.btn_outline {
+  border-color: #fff;
+}
+
+.cate_bar .cate_pill,
+.blog_section .blog_social .btn,
+.blog_section .blog_social .btn:focus,
+.blog_section .blog_social .btn:hover,
+.inner_content .btn_outline:focus,
+.inner_content .btn_outline:hover {
+  background-color: #fff;
+  border-color: #fff;
+  color: #000;
+}
+
+.single_bundle .bundle_back button,
+.btn_fill {
+  background-color: #fff;
+  border-color: #fff;
+  color: #000;
+}
+
+.inner_content a.btn_fill {
+  color: #000;
+  text-decoration: none;
+}
+
+.volte_highlights {
+  background-color: blue;
+  border-bottom: 1px solid #404040;
+  border-top: 1px solid #404040;
+}

@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business 2023 - Zong</title>
+
+  <link rel="stylesheet" href="css/main_bundle.css" />
+  <style>
+    .feedback_area.active {
+      bottom: 0;
+      right: 10px;
+      opacity: 1;
+    }
+
+    .feedback_area {
+      height: 440px;
+    }
+
+    .feedback_area .feedback_body .radio_wrapper .inputGroup {
+      display: inline-block;
+      position: relative;
+      width: 19%;
+    }
+
+    .feedback_area .feedback_body .radio_wrapper .inputGroup label::after {
+      left: 11px;
+      /* display: none; */
+      background: none;
+      height: 0;
+      width: 0;
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .feedback_area .feedback_body .radio_wrapper .inputGroup label {
+      padding: 0;
+      border: 1px solid transparent;
+      border-radius: 50%;
+    }
+
+    .feedback_area label {
+      cursor: pointer;
+    }
+
+    .feedback_area label img {
+      transition: all .6s;
+    }
+
+    .feedback_area .feedback_body .radio_wrapper .inputGroup input[type=radio]:checked~label img {
+      transform: scale(1.2);
+    }
+
+    .feedback_area .feedback_body .radio_wrapper .inputGroup input[type="radio"].error~label {
+      border-color: red;
+    }
+
+    .feedback_area .feedback_body .radio_wrapper .inputGroup label.error {
+      border-color: transparent !important;
+      color: red;
+      position: absolute;
+      text-align: center;
+      top: -19px;
+      width: 514%;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- header start -->
+  <header class="divframe transparent_header">
+    <!-- main nav start -->
+    <div class="nav_holder clearfix">
+      <div class="container">
+        <div class="menu_btn_holder bg-bar">
+          <a href="javascript:void(0);" class="lg_menu_trigger">
+            <small></small>
+            <!-- <img src="https://www.zong.com.pk/assets/images/home/bar.png" alt="menu"> -->
+          </a>
+        </div>
+        <div class="menu_btn_holder bg-search_alt">
+          <a href="javascript:void(0);" class="search_trigger">
+            <small></small>
+            <!-- <img src="https://www.zong.com.pk/assets/images/home/search-alt.png" alt="search"> -->
+          </a>
+        </div>
+        <div class="menu_btn_holder bg-user_alt">
+          <a href="https://zong.page.link/MZADeep" id="userbtn" target="_blank" rel="noopener">
+            <small></small>
+            <!-- <img src="https://www.zong.com.pk/assets/images/home/user-alt.png" alt="login"> -->
+          </a>
+        </div>
+        <div class="search_holder">
+          <span class="close_search float-start close_gbtn"><i class="fas fa-times"></i></span>
+          <div class="search_content float-end">
+            <script type="18f31754027b6e76bce12799-text/javascript">
+                ! function() {
+                  var e = document.createElement("script");
+                  e.type = "text/javascript", e.async = !0, e.src =
+                    "https://cse.google.com/cse.js?cx=005994932907585204733:j9xmf2jct6i";
+                  var t = document.getElementsByTagName("script")[0];
+                  t.parentNode.insertBefore(e, t)
+                }();
+              </script>
+            <div class="gcse-search" data-enableHistory="false"></div>
+          </div>
+        </div>
+        <a href="https://www.zong.com.pk/" class="logo">
+          <img src="https://www.zong.com.pk/assets/images/zong_logo.svg" alt="Zong 4G A New Dream" />
+          <img src="https://www.zong.com.pk/assets/images/cm_logo.svg" class="cm_logo" alt="China Mobile" />
+        </a>
+        <div id="menu_modal" class="lg_menu">
+          <a href="javascript:void(0);" class="close_btn close_nav"></a>
+          <div class="overlay_content">
+            <div class="menu_container">
+              <nav>
+                <ul>
+                  <li>
+                    <a href="https://www.zong.com.pk/prepaid">Prepaid</a>
+                    <ul class="sec">
+                      <li>
+                        <a href="https://www.zong.com.pk/prepaid"><span data-hover="All Offers">All Offers</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/prepaid/sim-lagao-offer"><span data-hover="Sim Lagao Offer">Sim
+                            Lagao Offer</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/prepaid/new-sim-offer"><span data-hover="New Sim Offer">New Sim
+                            Offer</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/prepaid/daily-voice-offer"><span
+                            data-hover="Daily Voice Offer">Daily Voice Offer</span></a>
+                      </li>
+                      <li>
+                        <a href="https://byn.zong.com.pk/byn/" rel="noopener" target="_blank"><span
+                            data-hover="BYN">BYN</span></a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/postpaid/">Postpaid</a>
+                    <ul class="sec">
+                      <li>
+                        <a href="https://www.zong.com.pk/postpaid"><span data-hover="All Tariffs">All Tariffs</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/postpaid/faqs"><span data-hover="FAQ">FAQ</span></a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/business">Business</a>
+                    <ul class="sec">
+                      <li>
+                        <a href="https://www.zong.com.pk/business"><span data-hover="English">English</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/business-chinese/"><span data-hover="中文">中文</span></a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/devices">Devices</a>
+                    <ul class="sec">
+                      <li>
+                        <a href="https://www.zong.com.pk/devices/mbb"><span data-hover="Mobile Broadband Devices">Mobile
+                            Broadband Devices</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/devices/book-your-4g-device"><span
+                            data-hover="Book your 4G device now">Book your 4G device now</span></a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/international-services">International</a>
+                    <ul class="sec">
+                      <li>
+                        <a href="https://www.zong.com.pk/onlineshop/ir-bundles"><span data-hover="IR Bundles">IR
+                            Bundles</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/international-roaming"><span
+                            data-hover="International Roaming">International Roaming</span></a>
+                      </li>
+                      <!-- <li><a href="https://www.zong.com.pk/international/ksa-bundles"><span data-hover="IR KSA Data Bundles">IR KSA Data Bundles</span></a></li> <li><a href="https://www.zong.com.pk/international/uae-bundles"><span data-hover="IR UAE Data Bundles">IR UAE Data Bundles</span></a></li> <li><a href="https://www.zong.com.pk/international/turkey-bundle"><span data-hover="IR Turkey Data Bundle">IR Turkey Data Bundle</span></a></li> <li><a href="https://www.zong.com.pk/international/australia-roaming-bundle"><span data-hover="Australia Postpaid IR Bundle">Australia Postpaid IR Bundle</span></a></li> -->
+                      <li>
+                        <a href="https://www.zong.com.pk/international/international-sms-rates"><span
+                            data-hover="International SMS">International SMS</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/international/customer-care"><span
+                            data-hover="International Customer Care">International Customer Care</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/international/direct-dialing"><span
+                            data-hover="International Direct Dialing">International Direct Dialing</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/international/idd-bundles"><span data-hover="IDD Bundles"> IDD
+                            Bundles</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/international/idd-my-own-bundle"><span data-hover="IDD MYOB">
+                            IDD MYOB</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/vas">Vas</a>
+                    <ul class="sec">
+                      <li>
+                        <a href="https://www.zong.com.pk/huawei-dcb"><span data-hover="Huawei DCB">Huawei DCB</span></a>
+                      </li>
+                      <!-- <li><a href="https://www.zong.com.pk/vas/zong-advance-loan"><span data-hover="Zong Advance Loan">Zong Advance Loan</span></a> </li> -->
+                      <li>
+                        <a href="https://www.zong.com.pk/internet/digital-content-services"><span
+                            data-hover="Digital Content Services">Digital Content Services</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/entertainment"><span
+                            data-hover="Entertainment">Entertainment</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/threeonezero-service"><span
+                            data-hover="*310# Service">*310# Service</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/sports-and-games"><span
+                            data-hover="Sports">Sports</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/utility"><span data-hover="Utility">Utility</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/religion"><span data-hover="Religion">Religion</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/zong-caller-name"><span data-hover="Zong Caller Name">Zong
+                            Caller Name</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/310-smart-ivr"><span data-hover="310 Smart IVR ">310 Smart
+                            IVR
+                          </span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/310-sms-service"><span data-hover="310 Sms Service">310 Sms
+                            Service
+                          </span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/zong-intro-me-service"><span
+                            data-hover="Zong Intro Me Service">Zong Intro Me Service
+                          </span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/waada"><span data-hover="Waada Insurance">Waada Insurance
+                          </span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/my-zong-app-priceoyepk"><span
+                            data-hover="PriceOye">PriceOye </span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/vas/become-our-digital-partner"><span
+                            data-hover="Become our Digital Partner">Become our Digital Partner
+                          </span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/prepaid/baqi-paisa-service"><span
+                            data-hover="Baqi Paisa Service">Baqi Paisa Service
+                          </span></a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/online-booking">Online Booking</a>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/paymax"><span data-hover="Paymax">Paymax</span></a>
+                    <ul class="sec">
+                      <!-- <li><a href="https://www.zong.com.pk/paymax/mobile-account"><span data-hover="Mobile Account">Mobile Account</span></a></li>-->
+                      <li>
+                        <a href="https://www.zong.com.pk/paymax/outlets"><span data-hover="PayMax Outlet">PayMax
+                            Outlet</span></a>
+                      </li>
+                      <li>
+                        <a href="https://www.zong.com.pk/paymax/agent-locator"><span data-hover="Agent Locator">Agent
+                            Locator</span></a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/about-zong/zong-complaints">Consumer Complaints</a>
+                  </li>
+                  <li>
+                    <a href="https://www.zong.com.pk/postpaid/payment-methods-postpaid"><span
+                        data-hover="Payment Method">Payment Methods</span></a>
+                  </li>
+                  <li class="ud_link">
+                    <a href="https://www.zong.com.pk/ud"><span data-hover="اردو">اردو</span></a>
+                  </li>
+                  <li class="sm-none bg-search">
+                    <a href="javascript:void(0);" class="search_trigger">
+                      <small></small>
+                    </a>
+                  </li>
+                  <li class="sm-none bg-acc">
+                    <a href="https://zong.page.link/MZADeep" id="userbtn" target="_blank" rel="noopener">
+                      <small> </small>
+                    </a>
+                  </li>
+                  <li class="d-sm-block d-lg-none">
+                    <a href="https://www.zong.com.pk/join-zong-4g">Join Zong 4G</a>
+                  </li>
+                  <li class="d-sm-block d-lg-none">
+                    <a href="https://zong.page.link/MZADeep" id="userbtn" target="_blank" rel="noopener">My Account</a>
+                  </li>
+                </ul>
+              </nav>
+              <div class="search_holder">
+                <span class="close_search float-start close_gbtn"><i class="fas fa-times"></i></span>
+                <div class="search_content float-end">
+                  <script type="18f31754027b6e76bce12799-text/javascript">
+                      ! function() {
+                        var e = document.createElement("script");
+                        e.type = "text/javascript", e.async = !0, e.src =
+                          "https://cse.google.com/cse.js?cx=005994932907585204733:j9xmf2jct6i";
+                        var t = document.getElementsByTagName("script")[0];
+                        t.parentNode.insertBefore(e, t)
+                      }();
+                    </script>
+                  <div class="gcse-search" data-enableHistory="false"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- main nav end -->
+  </header>
+  <!-- header end -->
+
+  <section class="inner_hero d-md-block">
+    <section class="business_hero_slider clearfix">
+      <article id="big" class="big_img owl-carousel owl-theme">
+        <div class="big_img_item">
+          <div class="big_img_item_media">
+            <div class="media_overlay"></div>
+            <picture>
+              <source media="(min-width: 575px)" srcset="images/slider/slide_1.jpg" />
+              <img src="images/slider/slide_1_sm.jpg" alt="img" />
+            </picture>
+          </div>
+
+          <div class="big_img_item_content">
+            <div class="container">
+              <div class="big_img_item_content_wrapper">
+                <div class="content_title_wrapper">
+                  <h2>Business Solutions by Zong</h2>
+                </div>
+
+                <div class="content_wrapper pt-3">
+                  <p>Zong 4G: Your Ultimate Business Solution.</p>
+                </div>
+
+                <div class="content_link_wrapper pt-3">
+                  <a href="javascript:void(0);" class="btn btn_fill light">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="big_img_item">
+          <div class="big_img_item_media">
+            <div class="media_overlay"></div>
+            <picture>
+              <source media="(min-width: 575px)" srcset="images/slider/slide_2.jpg" />
+              <img src="images/slider/slide_2_sm.jpg" alt="img" />
+            </picture>
+          </div>
+
+          <div class="big_img_item_content">
+            <div class="container">
+              <div class="big_img_item_content_wrapper">
+                <div class="content_title_wrapper">
+                  <h2>Connect With Our Data Products</h2>
+                </div>
+
+                <div class="content_wrapper pt-3">
+                  <p>All our data products at your fingertips</p>
+                </div>
+
+                <div class="content_link_wrapper pt-3">
+                  <a href="javascript:void(0);" class="btn btn_fill light">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="big_img_item">
+          <div class="big_img_item_media">
+            <div class="media_overlay"></div>
+            <picture>
+              <source media="(min-width: 575px)" srcset="images/slider/slide_3.jpg" />
+              <img src="images/slider/slide_3_sm.jpg" alt="img" />
+            </picture>
+          </div>
+
+          <div class="big_img_item_content">
+            <div class="container">
+              <div class="big_img_item_content_wrapper">
+                <div class="content_title_wrapper">
+                  <h2>Manage your Business</h2>
+                </div>
+
+                <div class="content_wrapper pt-3">
+                  <p>Managing your business made seamless and easier.</p>
+                </div>
+
+                <div class="content_link_wrapper pt-3">
+                  <a href="javascript:void(0);" class="btn btn_fill light">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="thumbs" class="hero_thumbs owl-carousel owl-theme">
+        <div class="hero_thumbs_item" style="background-image: url(images/slider/slide_1_sm.jpg)">
+          <!-- <div class="hero_thumbs_overlay"></div> -->
+        </div>
+
+        <div class="hero_thumbs_item" style="background-image: url(images/slider/slide_2_sm.jpg)">
+          <!-- <div class="hero_thumbs_overlay"></div> -->
+        </div>
+
+        <div class="hero_thumbs_item" style="background-image: url(images/slider/slide_3_sm.jpg)">
+          <!-- <div class="hero_thumbs_overlay"></div> -->
+        </div>
+      </article>
+    </section>
+  </section>
+
+  <main role="main" class="home_content clearfix">
+    <section class="inner_new_single business_new clearfix">
+      <section class="bs_category">
+        <div class="inner_container">
+          <div class="bs_section_title text-center">
+            <h1>Tailored To Fit Your Business Needs</h1>
+          </div>
+          <article class="bs_category_holder">
+            <div class="bs_category_single">
+              <a href="javascript:void(0);"></a>
+              <div class="bs_category_single_media">
+                <img src="images/com_go.jpg" alt="img" />
+                <div class="bs_category_single_media_overlay"></div>
+              </div>
+
+              <article class="bs_category_single_content">
+                <h4>Communication On The Go</h4>
+                <div class="bs_category_single_content_wrapper">
+                  <p>
+                    Experience seamless communication on the go for your
+                    business.
+                  </p>
+                  <p>Learn More</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="bs_category_single">
+              <a href="javascript:void(0);"></a>
+              <div class="bs_category_single_media">
+                <img src="images/connect_data.jpg" alt="img" />
+                <div class="bs_category_single_media_overlay"></div>
+              </div>
+
+              <article class="bs_category_single_content">
+                <h4>Connect With Our Data Products</h4>
+                <div class="bs_category_single_content_wrapper">
+                  <p>All our data products at your fingertips</p>
+                  <p>Learn More</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="bs_category_single">
+              <a href="javascript:void(0);"></a>
+              <div class="bs_category_single_media">
+                <img src="images/iot_cate.jpg" alt="img" />
+                <div class="bs_category_single_media_overlay"></div>
+              </div>
+
+              <article class="bs_category_single_content">
+                <h4>IoT Solutions</h4>
+                <div class="bs_category_single_content_wrapper">
+                  <p>
+                    Comprehensive IoT Solutions: Enterprise Needs Anytime,
+                    Anywhere.
+                  </p>
+                  <p>Learn More</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="bs_category_single">
+              <a href="javascript:void(0);"></a>
+              <div class="bs_category_single_media">
+                <img src="images/manage_bus.jpg" alt="img" />
+                <div class="bs_category_single_media_overlay"></div>
+              </div>
+
+              <article class="bs_category_single_content">
+                <h4>Manage your Business</h4>
+                <div class="bs_category_single_content_wrapper">
+                  <p>Managing your business made seamless and easier.</p>
+                  <p>Learn More</p>
+                </div>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="manage_main_section ptb_60 clearfix">
+      <article class="manage_content" data-aos="fade-up">
+        <div class="bs_section_title">
+          <div class="inner_container">
+            <div class="row justify-content-center">
+              <div class="col-lg-5">
+                <h2>Manage Your Business</h2>
+              </div>
+
+              <div class="col-lg-5">
+                <p>
+                  Elevate your business with Zong 4G comprehensive management
+                  solutions. Efficiently handle operations, optimize
+                  resources, and enhance customer experiences for unmatched
+                  success in the competitive market.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="manageBgs" class="manage_bg owl-carousel owl-theme">
+        <div class="manage_bg_item" style="background-image: url(images/managed/bulk.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/uplink.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/fleet.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/mobile.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/identity.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/track.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/sms.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/campus.jpg)"></div>
+        <div class="manage_bg_item" style="background-image: url(images/managed/hotline.jpg)"></div>
+      </article>
+      <div class="bg_overlay"></div>
+
+      <article id="manageThumbs" class="manage_thumbs owl-carousel owl-theme">
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_bulk"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Bulk Voice Message</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_linkup"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Zong LINKUP</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_fleet"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Fleet Management System</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_mobile"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Mobile Connect</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_identity"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Zong Identity Gateway</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_track"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Zong Track</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_sms"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Corporate Bulk SMS</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_campus"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Campus Management Solutions</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="card manage_thumb_single">
+          <div class="card-body">
+            <div class="manage_wrapper">
+              <div class="icon_holder">
+                <svg class="manage_icon">
+                  <use xlink:href="images/managed/manage_sprite.svg#icon_hotline"></use>
+                </svg>
+              </div>
+              <h5 class="card-title">Zong Hotline</h5>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="bs_single_full ptb_60 clearfix d-none">
+      <div class="inner_container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="row align-items-center">
+              <div class="col-lg-5 offset-md-1 order-md-2">
+                <div class="bs_single_full_media">
+                  <img src="images/power_side.jpg" alt="img" />
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="bs_single_full_content">
+                  <div class="bs_section_title mb-3">
+                    <h2>More Power To You</h2>
+                  </div>
+
+                  <p>
+                    With an unparalleled Vision, industry insight and wide
+                    ranging business solution,zong 4G is your best bet,capable
+                    of taking your business to places and beyond your dreams.
+                  </p>
+                  <a href="javascript:void(0);" class="btn btn_outline">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="connect_data_section ptb_80 clearfix">
+      <div class="bs_section_title text-center">
+        <h2 data-aos="fade-up">Connect With Our Data Products</h2>
+        <p data-aos="fade-up" data-aos-delay="200">
+          All our data products at your fingertips.
+        </p>
+      </div>
+
+      <div class="inner_container" data-aos="fade-left">
+        <div class="data_carousel owl-carousel">
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_mbb.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Mobile Broadband</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>Wireless Connectivity for Mobile Devices, Tablets.</p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_pool.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Data Pool</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>
+                  Effortless Data Sharing: One Number, Multiple Employees
+                  Covered.
+                </p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_connect.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Zong Connect</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>
+                  Postpaid Hybrid Bundles with 4G Router, No Internet
+                  Overages.
+                </p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_bbc.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Business Branch Connectivity (Private Leased Circuit)</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>
+                  A point-to-point digitally leased line, based on a dedicated
+                  private link.
+                </p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_dia.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Dedicated Internet Access</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>
+                  Zong 4G DIA: High-Capacity, Secure Business Connectivity
+                  Solution.
+                </p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_mpls.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Zong MPLS</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>Zong 4G Unveils Zong MPLS: Pakistan's Top Data Network.</p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="data_carousel_item">
+            <a href="javascript:void(0);"></a>
+            <div class="data_carousel_item_media">
+              <img src="images/data_sd.jpg" alt="img" />
+              <!-- <div class="data_carousel_item_media_overlay"></div> -->
+            </div>
+
+            <article class="data_carousel_item_content">
+              <h4>Software Defined WAN SD Connect</h4>
+              <div class="data_carousel_item_content_wrapper">
+                <p>Software Defined wan sd connect with our data</p>
+                <p>Learn More</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="iot_section ptb_60 clearfix">
+      <div class="inner_container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <div class="bs_section_title text-center">
+              <h2 data-aos="fade-up">IoT Solutions</h2>
+              <p data-aos="fade-up" data-aos-delay="200">
+                One window loT solutions for all the Enterprise needs backed
+                by Pakistan strongest 4G ne work. Solutions that work for
+                every enterprise any time anywhere.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-md-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <article class="iot_single">
+              <a href="javascript:void(0);"></a>
+              <div class="iot_single_header">
+                <div class="iot_icon">
+                  <img src="images/iot_chain.svg" alt="icon" />
+                </div>
+                <h4>Cold Chain Monitoring</h4>
+              </div>
+
+              <div class="iot_single_content">
+                <p>Ensuring product quality across the supply chain.</p>
+                <p class="btn btn_outline">
+                  Learn More
+                  <i class="icon-arrow-right"></i>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <article class="iot_single">
+              <a href="javascript:void(0);"></a>
+              <div class="iot_single_header">
+                <div class="iot_icon">
+                  <img src="images/iot_fleet.svg" alt="icon" />
+                </div>
+                <h4>Smart Fleet Management</h4>
+              </div>
+
+              <div class="iot_single_content">
+                <p>Complete Vehicle Management Solutions.</p>
+                <p class="btn btn_outline">
+                  Learn More
+                  <i class="icon-arrow-right"></i>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <article class="iot_single">
+              <a href="javascript:void(0);"></a>
+              <div class="iot_single_header">
+                <div class="iot_icon">
+                  <img src="images/iot_fuel.svg" alt="icon" />
+                </div>
+                <h4>Fuel Monitoring</h4>
+              </div>
+
+              <div class="iot_single_content">
+                <p>Enabling Enterprises Cost Control Fuel Efficiency.</p>
+                <p class="btn btn_outline">
+                  Learn More
+                  <i class="icon-arrow-right"></i>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <article class="iot_single">
+              <a href="javascript:void(0);"></a>
+              <div class="iot_single_header">
+                <div class="iot_icon">
+                  <img src="images/iot_genset.svg" alt="icon" />
+                </div>
+                <h4>Genset Monitoring</h4>
+              </div>
+
+              <div class="iot_single_content">
+                <p>Business Control Power Generation, Theft Prevention.</p>
+                <p class="btn btn_outline">
+                  Learn More
+                  <i class="icon-arrow-right"></i>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="800">
+            <article class="iot_single">
+              <a href="javascript:void(0);"></a>
+              <div class="iot_single_header">
+                <div class="iot_icon">
+                  <img src="images/iot_water.svg" alt="icon" />
+                </div>
+                <h4>Water Management</h4>
+              </div>
+
+              <div class="iot_single_content">
+                <p>
+                  Real-Time Monitoring: Water Conservation, Quality Assurance.
+                </p>
+                <p class="btn btn_outline">
+                  Learn More
+                  <i class="icon-arrow-right"></i>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="1000">
+            <article class="iot_single">
+              <a href="javascript:void(0);"></a>
+              <div class="iot_single_header">
+                <div class="iot_icon">
+                  <img src="images/iot_energy.svg" alt="icon" />
+                </div>
+                <h4>Energy Management</h4>
+              </div>
+
+              <div class="iot_single_content">
+                <p>
+                  All-in-One Solution: Enterprises Save Up to 30% Electricity.
+                </p>
+                <p class="btn btn_outline">
+                  Learn More
+                  <i class="icon-arrow-right"></i>
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-sec d-none" style="background-image: url(images/download.jpg)">
+      <div class="download-overlay"></div>
+      <div class="inner_container">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-lg-6">
+            <div class="heading text-center">
+              <h2>Download Information Pack of Zong Business</h2>
+              <a href="#" class="btn btn_outline light mt-5">Download Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="com_go_section clearfix ptb_80">
+      <div class="bs_section_title text-center">
+        <h2 data-aos="fade-up">Communication On The Go</h2>
+        <p data-aos="fade-up">
+          Experience seamless communication on the go for your business.
+        </p>
+      </div>
+      <div class="row g-0">
+        <div class="col-lg-3" data-aos="fade-up">
+          <article class="com_single">
+            <a href="javascript:void(0);"></a>
+            <div class="com_single_media">
+              <img src="images/com_postpaid.jpg" alt="img" />
+              <div class="com_single_media_overlay"></div>
+            </div>
+
+            <article class="com_single_content">
+              <h4>Zong Business Postpaid</h4>
+            </article>
+          </article>
+        </div>
+
+        <div class="col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <article class="com_single">
+            <a href="javascript:void(0);"></a>
+            <div class="com_single_media">
+              <img src="images/com_pri.jpg" alt="img" />
+              <div class="com_single_media_overlay"></div>
+            </div>
+
+            <article class="com_single_content">
+              <h4>Primary Rate Interface</h4>
+            </article>
+          </article>
+        </div>
+
+        <div class="col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <article class="com_single">
+            <a href="javascript:void(0);"></a>
+            <div class="com_single_media">
+              <img src="images/com_customer.jpg" alt="img" />
+              <div class="com_single_media_overlay"></div>
+            </div>
+
+            <article class="com_single_content">
+              <h4>Customer Acquisition Platform</h4>
+            </article>
+          </article>
+        </div>
+
+        <div class="col-lg-3" data-aos="fade-up" data-aos-delay="600">
+          <article class="com_single">
+            <a href="javascript:void(0);"></a>
+            <div class="com_single_media">
+              <img src="images/com_push.jpg" alt="img" />
+              <div class="com_single_media_overlay"></div>
+            </div>
+
+            <article class="com_single_content">
+              <h4>Push to Talk</h4>
+            </article>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="client_section clearfix ptb_60 d-none">
+      <div class="inner_container">
+        <div class="bs_section_title text-center">
+          <h2 data-aos="fade-left">Clients</h2>
+        </div>
+
+        <div class="client-slider owl-carousel owl-theme text-center">
+          <div class="client-item">
+            <img src="images/clients/client_fp.png" alt="img" />
+          </div>
+
+          <div class="client-item">
+            <img src="images/clients/client_reckeit.png" alt="img" />
+          </div>
+
+          <div class="client-item">
+            <img src="images/clients/client_sc.png" alt="img" />
+          </div>
+
+          <div class="client-item">
+            <img src="images/clients/client_ss.png" alt="img" />
+          </div>
+
+          <div class="client-item">
+            <img src="images/clients/client_coke.png" alt="img" />
+          </div>
+
+          <div class="client-item">
+            <img src="images/clients/client_kansai.png" alt="img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial_section clearfix d-none">
+      <div class="inner_container">
+        <article class="testimonial_bg">
+          <img src="images/testimonial.jpg" alt="img" />
+        </article>
+
+        <article class="testimonial_holder"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="upper1">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-sm-8 mx-auto">
+          <!-- extended footer start -->
+          <section class="ext_footer clearfix">
+            <ul>
+              <!-- <li>Connect with Us</li> -->
+              <li>Reach Us</li>
+              <li>
+                <a target="_blank" href="https://www.facebook.com/Zongers" rel="noopener"><img
+                    src="https://www.zong.com.pk/assets/images/fb_icon_outline.svg" alt="icon" /></a>
+              </li>
+              <li>
+                <a rel="noopener" href="https://twitter.com/zongers"><img
+                    src="https://www.zong.com.pk/assets/images/tw_icon_outline.svg" alt="icon" /></a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/zong.official/?fbclid=IwAR11Qfa3tVRL886l5cloNK2_Lgm1B4muTr2dQvQ5d-MgZOnzOggGZpBRag8"
+                  target="_blank" rel="noopener"><img src="https://www.zong.com.pk/assets/images/insta_icon_outline.png"
+                    alt="icon" /></a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/channel/UCpgGe1f7cK-OSGtNcTBepCA" target="_blank" rel="noopener"><img
+                    src="https://www.zong.com.pk/assets/images/yt_icon_outline.svg" alt="icon" /></a>
+              </li>
+              <li>
+                <a target="_blank" href="http://www.onelink.to/myzongapp" rel="noopener"><img
+                    src="https://www.zong.com.pk/assets/images/app_icon_outline.svg" alt="icon" /></a>
+              </li>
+              <li>
+                <a target="_blank" href="https://www.zong.com.pk/vas/threeonezero-service" rel="noopener"><img
+                    src="https://www.zong.com.pk/assets/images/310_icon_outline.svg" alt="icon" /></a>
+              </li>
+              <!-- <li><a target="_blank" href="https://ecare.zong.com.pk/ecare/Login.aspx" target="_blank"><img src="https://www.zong.com.pk/assets/images/ecare_icon_outline.svg" alt="icon"></a></li> -->
+              <!-- <li><a href="javascript:void(window.open('https://livechat.zong.com.pk/chat.php','','width=590,height=760,left=0,top=0,resizable=yes,menubar=no,location=no,status=yes,scrollbars=yes'))"><img src="https://www.zong.com.pk/assets/images/live_chat.svg" alt="Live Chat"></a> </li> -->
+              <!-- <li><a href="https://www.zong.com.pk/live-chat-notification"><img src="https://www.zong.com.pk/assets/images/live_chat.svg" alt="Live Chat"></a> </li> -->
+              <!-- <li><a href="javascript:void(0);"><img src="https://www.zong.com.pk/assets/images/ld_icon_outline.svg" alt="icon"></a></li> -->
+            </ul>
+          </section>
+          <!-- extended footer end -->
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-12">
+          <div class="footer_single d-block text-center">
+            <ul>
+              <li>
+                <a href="https://www.zong.com.pk/about-zong">About Us</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/international-services">International Services</a>
+              </li>
+              <!-- <li><a href="https://www.zong.com.pk/about-zong/press-release">Latest Happenings</a></li> -->
+              <li>
+                <a href="https://www.zong.com.pk/about-zong/press-release">Zong Communications Hub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk//corporate-social-responsibility">Corporate Social Responsibility</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/my-zong-app">My Zong App</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/procurement">Vendor Portal</a>
+              </li>
+              <li><a href="https://www.zong.com.pk/careers">Careers</a></li>
+              <li>
+                <a href="https://www.zong.com.pk/sim-price">SIM Price</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/contact-us">Contact Us</a>
+              </li>
+              <!-- <li> <a href="javascript:void(window.open('https://livechat.zong.com.pk/chat.php','','width=590,height=760,left=0,top=0,resizable=yes,menubar=no,location=no,status=yes,scrollbars=yes'))">Live Chat</a> </li> -->
+              <!-- <li> <a href="https://www.zong.com.pk/live-chat-notification">Live Chat</a> </li> -->
+              <li>
+                <a href="https://www.zong.com.pk/fund-raising-status">Bhasha Dam Fund</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/pta-terms-conditions">PTA Terms &amp; Conditions</a>
+              </li>
+              <li>
+                <a href="https://byn.zong.com.pk/byn" target="_blank" rel="noopener">BYN Portal</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/about-zong/sim-issuance-process">SIM Issuance Process</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/transfer-of-sim-of-deceased-person">TOSDP</a>
+              </li>
+              <li>
+                <a href="https://www.zong.com.pk/vas/become-our-digital-partner">Become our Digital Partner</a>
+              </li>
+              <li>
+                <a href="https://zong.com.pk/uploads/Ref%20Frnachise%20Ad%20May%202023_29th%20May.pdf"
+                  target="_blank">Become a Zong Franchisee</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-12">
+          <div class="copyright text-center d-block">
+            <span>© ZONG 2023. All rights reserved.</span>
+            <span class="d-block">Developed &amp; Maintained by
+              <a href="https://www.i-o.digital/" target="_blank" rel="noopener">
+                IO DIGITAL
+              </a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/all.min.js"></script>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/simplebar.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/textify.min.js"></script>
+  <script src="js/fancybox.umd.js"></script>
+  <script src="js/csr_custom.js"></script>
+
+  <script>
+    jQuery(document).ready(function ($) {
+      $(".btnCategory").click(function () {
+        $(this).next().toggleClass("active");
+      });
+
+      /* hero slider start */
+      var bigimage = $("#big");
+      var thumbs = $("#thumbs");
+      //var totalslides = 10;
+      var syncedSecondary = true;
+
+      bigimage
+        .owlCarousel({
+          autoplay: true,
+          autoplaySpeed: 1500,
+          autoplayTimeout: 8000,
+          smartSpeed: 2000,
+          navSpeed: 2000,
+          dots: false,
+          items: 1,
+          loop: true,
+          // responsiveRefreshRate: 200,
+          responsive: {
+            0: {
+              nav: false,
+            },
+
+            575: {
+              nav: false,
+            },
+
+            600: {
+              nav: true,
+              navText: [
+                '<i class="fa fa-chevron-left" aria-hidden="true"></i>',
+                '<i class="fa fa-chevron-right" aria-hidden="true"></i>',
+              ],
+            },
+          },
+        })
+        .on("changed.owl.carousel", syncPosition);
+
+      thumbs
+        .on("initialized.owl.carousel", function () {
+          thumbs.find(".owl-item").eq(0).addClass("current");
+        })
+        .owlCarousel({
+          items: 3,
+          dots: false,
+          nav: false,
+          slideBy: 3,
+        })
+        .on("changed.owl.carousel", syncPosition2);
+
+      function syncPosition(el) {
+        //if loop is set to false, then you have to uncomment the next line
+        //var current = el.item.index;
+
+        //to disable loop, comment this block
+        console.log(el);
+        var count = el.item.count - 1;
+        var current = Math.round(el.item.index - el.item.count / 2 - 0.5);
+
+        if (current < 0) {
+          current = count;
+        }
+        if (current > count) {
+          current = 0;
+        }
+        //to this
+        thumbs
+          .find(".owl-item")
+          .removeClass("current")
+          .eq(current)
+          .addClass("current");
+        var onscreen = thumbs.find(".owl-item.active").length - 1;
+        console.log(onscreen);
+        var start = thumbs.find(".owl-item.active").first().index();
+        var end = thumbs.find(".owl-item.active").last().index();
+        console.log(end);
+        if (current > end) {
+          thumbs.data("owl.carousel").to(current, 100, true);
+        }
+        if (current < start) {
+          thumbs.data("owl.carousel").to(current - onscreen, 100, true);
+        }
+      }
+
+      function syncPosition2(el) {
+        if (syncedSecondary) {
+          var number = el.item.index;
+          bigimage.data("owl.carousel").to(number, 100, true);
+        }
+      }
+
+      thumbs.on("click", ".owl-item", function (e) {
+        e.preventDefault();
+        var number = $(this).index();
+        bigimage.data("owl.carousel").to(number, 1500, true);
+      });
+      /* hero slider end */
+
+      /* manage slider start */
+      var manageBgs = $("#manageBgs");
+      var manageThumbs = $("#manageThumbs");
+      //var totalslides = 10;
+      var syncedManaged = true;
+
+      manageBgs
+        .owlCarousel({
+          autoplay: true,
+          autoplayTimeout: 3000,
+          autoplaySpeed: 12000,
+          loop: true,
+          animateOut: "fadeOut",
+          dots: false,
+          items: 1,
+          responsiveRefreshRate: 200,
+          responsive: {
+            0: {
+              nav: false,
+            },
+
+            575: {
+              nav: false,
+            },
+
+            600: {
+              nav: false,
+              /* navText: [
+                '<i class="fa fa-chevron-left" aria-hidden="true"></i>',
+                '<i class="fa fa-chevron-right" aria-hidden="true"></i>',
+              ], */
+            },
+          },
+        })
+        .on("changed.owl.carousel", syncPosition3);
+
+      manageThumbs
+        .on("initialized.owl.carousel", function () {
+          manageThumbs.find(".owl-item").eq(0).addClass("current");
+        })
+        .owlCarousel({
+          margin: 10,
+          dots: false,
+          nav: false,
+          responsive: {
+            0: {
+              items: 2,
+              slideBy: 2,
+            },
+
+            575: {
+              items: 2,
+              slideBy: 2,
+            },
+
+            600: {
+              items: 6,
+              slideBy: 6,
+            },
+          },
+        })
+        .on("changed.owl.carousel", syncPosition4);
+
+      function syncPosition3(el) {
+        //if loop is set to false, then you have to uncomment the next line
+        //var current = el.item.index;
+
+        //to disable loop, comment this block
+        console.log(el);
+        var count = el.item.count - 1;
+        var current = Math.round(el.item.index - el.item.count / 2 - 0.5);
+
+        if (current < 0) {
+          current = count;
+        }
+        if (current > count) {
+          current = 0;
+        }
+        //to this
+        manageThumbs
+          .find(".owl-item")
+          .removeClass("current")
+          .eq(current)
+          .addClass("current");
+        var onscreen = manageThumbs.find(".owl-item.active").length - 1;
+        console.log(onscreen);
+        var start = manageThumbs.find(".owl-item.active").first().index();
+        var end = manageThumbs.find(".owl-item.active").last().index();
+        console.log(end);
+        if (current > end) {
+          manageThumbs.data("owl.carousel").to(current, 100, true);
+        }
+        if (current < start) {
+          manageThumbs.data("owl.carousel").to(current - onscreen, 100, true);
+        }
+      }
+
+      function syncPosition4(el) {
+        if (syncedManaged) {
+          var number = el.item.index;
+          manageBgs.data("owl.carousel").to(number, 100, true);
+        }
+      }
+
+      manageThumbs.on("click", ".owl-item", function (e) {
+        e.preventDefault();
+        var number = $(this).index();
+        manageBgs.data("owl.carousel").to(number, 300, true);
+      });
+      /* manage slider end */
+
+      var conncetData = $(".data_carousel");
+
+      conncetData.owlCarousel({
+        autoplay: false,
+        dots: true,
+        loop: false,
+        //   stagePadding: 20,
+        margin: 20,
+        responsive: {
+          0: {
+            items: 1,
+            stagePadding: 10,
+          },
+
+          575: {
+            items: 1,
+            stagePadding: 10,
+          },
+
+          600: {
+            items: 3,
+          },
+        },
+      });
+
+      $(".client-slider").owlCarousel({
+        loop: true,
+        margin: 10,
+        dots: false,
+        autoplay: true,
+        autoplaySpeed: 1000,
+        responsive: {
+          0: {
+            items: 1,
+          },
+          576: {
+            items: 6,
+          },
+          768: {
+            items: 6,
+          },
+          991: {
+            items: 4,
+          },
+        },
+      });
+    });
+  </script>
+</body>
+
+</html>
